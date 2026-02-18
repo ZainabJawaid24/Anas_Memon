@@ -46,11 +46,12 @@ body{
     border-radius: 15px;
     color: rgb(24, 23, 23);
     padding: 15px 25px;
-    animation: zoomFade 1s ease-out forwards
+    animation: zoomFade 1s ease-out forwards;
 }
 .btn1{
     border: 1px solid white;
     border-radius: 15px;
+    animation: zoomFade 1s ease-out forwards;
 }
 .fade-slide{
     animation: fadeSlide 1s ease-out forwards;
@@ -71,4 +72,10 @@ body{
 }
 .services{
     font-size: 40px;
+}
+.btn4{
+    border-radius: 15px;
+    color: rgb(24, 23, 23);
+    padding: 15px 25px;
+    animation: zoomFade 1s ease-out forwards
 }
